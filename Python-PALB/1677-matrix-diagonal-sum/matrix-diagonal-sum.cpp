@@ -9,10 +9,10 @@ public:
                 if(i==j){
                     sum+=mat[i][j];
                 }
-                if(j==n-i-1){
-                    if(i!=j){
+                if(i!=j && j==n-i-1 ){
+                    
                         sum+=mat[i][j];
-                    }
+                    
                 }
                 // if(i==j){
                 //     if(j==n-i-1){

@@ -23,7 +23,7 @@ public:
                 count++;
             }
         }
-        if(i!=0 && i!=N-1 && N>2){
+        if(i>=1 && i<=N-1){
             if(flowerbed[i]==0){
                 if(flowerbed[i-1]==0 && flowerbed[i+1]==0){
                     flowerbed[i]=1;

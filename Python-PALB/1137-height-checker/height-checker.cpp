@@ -6,7 +6,7 @@ public:
         int count=0;
         int k=0;
         v=heights;
-        sort(v.begin(),v.end());
+        sort(heights.begin(),heights.end());
         for(int j=0;j<N;j++){
             if(heights[j]!=v[k]){
                 count++;

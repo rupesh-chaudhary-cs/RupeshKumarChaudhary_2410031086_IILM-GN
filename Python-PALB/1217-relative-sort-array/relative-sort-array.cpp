@@ -23,7 +23,7 @@ public:
             v.push_back(v1[i]);
         }
         arr1=v;
-        return arr1;
+        return v;
         
     }
 };

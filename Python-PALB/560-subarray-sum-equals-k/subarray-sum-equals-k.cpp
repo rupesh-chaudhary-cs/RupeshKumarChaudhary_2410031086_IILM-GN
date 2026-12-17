@@ -7,7 +7,7 @@ public:
         int count=0;
         for(int i=0;i<N;i++){
             sum+=nums[i];
-            if(sum==k){
+            if(nums[i]==k){
                 count++;
             }
             for(int j=i+1;j<N;j++){

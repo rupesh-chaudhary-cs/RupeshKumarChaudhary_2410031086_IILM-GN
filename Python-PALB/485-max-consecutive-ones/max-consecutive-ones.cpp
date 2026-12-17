@@ -11,8 +11,10 @@ public:
                 if(continousOne>maximumOne){
                     maximumOne=continousOne;
                     
+                    
                 }
                 continousOne=0;
+                
             }
             if(i==N-1){
                 if(continousOne>maximumOne){

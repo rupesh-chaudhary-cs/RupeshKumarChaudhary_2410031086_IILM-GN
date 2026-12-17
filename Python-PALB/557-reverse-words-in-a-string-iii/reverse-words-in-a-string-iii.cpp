@@ -1,21 +1,21 @@
 class Solution {
 public:
     string reverseWords(string s) {
+        int i=0;
         int N=s.size();
-        int j=0;
-        for(int i=0;i<=N;i++){
-            int k=i;
-            if(s[i]==' ' || i==s.size()){
-                while(j<k){
-                    swap(s[j],s[k-1]);
-                    j++;
+        int j;
+        for(int k=0;k<=N;k++){
+            if(isspace(s[k]) || k==N){
+                j=k+1;
+                while(i<k){
+                    swap(s[i],s[k-1]);
+                    i++;
                     k--;
                 }
-                j=i+1;
+                
             }
-        
-            
+            i=j;
         }
-        return s;
+         return s;
     }
 };
